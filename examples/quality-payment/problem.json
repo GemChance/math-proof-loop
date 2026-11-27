@@ -1,0 +1,11 @@
+{
+  "statement": "Fix a natural number N>=2 and market parameters r>0 and v>0. A platform first commits to a common unit payment p>=0. The N identical websites then choose q_i>=0 simultaneously, and Q=sum_i q_i. For Q>0, website i earns r q_i/[Q(1+Q)] + p q_i - q_i^2/2. At Q=0 give each website r/N. The platform earns v Q/(1+Q) - pQ. Study the pure-strategy website continuation and the resulting profit-maximizing platform quote. Free use is the same market at p=0. Determine whether an optimal positive quote can strictly increase total output and strictly lower each website’s net profit relative to free use, holding r, v and N fixed. Find necessary and sufficient conditions, including how the possibility depends on N and r, and identify the interval of v if nonempty. An implicit threshold is fine if its existence and uniqueness are shown. Give an exact numerical witness if possible. Justify both the site equilibrium against global deviations and the platform optimum over every p>=0. Use the original problem only and distinguish a global optimum from a stationary candidate. Provide a self-contained proof.",
+  "routes": [
+    "Derive website best responses, equilibrium symmetry and global deviations. Attack any unjustified concavity claim.",
+    "Solve the platform problem globally by changing the decision variable from the unit quote to total supply.",
+    "Obtain an exact website-profit difference or derivative and determine the sharp loss and recovery intervals.",
+    "Determine the parameter boundary by website count using exact algebra or limiting cases; check equality cases.",
+    "Independently construct an exact numerical witness and verify the chosen quote is the global private optimum.",
+    "Try to disprove naive claims about profit monotonicity or the existence of a unique return to free-use profit."
+  ]
+}

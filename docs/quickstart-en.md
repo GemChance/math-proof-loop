@@ -11,6 +11,8 @@ python3 -m unittest discover -s tests -v
 
 The scripted author initially omits half of a parity argument, then revises it after criticism. Inspect `runs/demo/steps/` and `runs/demo/result.json`.
 
+For a research-scale example, see the [AI quality payments benchmark](../examples/quality-payment/). The case asks when an AI platform's optimal payment raises original output while lowering website profits. It includes the benchmark input, a proof and run report in Chinese, and Lean and SymPy checks. The report records the independent agent results and where the public runner stalled.
+
 For a live run, set `MATH_PROOF_API_KEY` in your local environment. Set the optional `MATH_PROOF_BASE_URL` to the `/v1` base of an HTTPS Responses-compatible gateway.
 
 ```bash

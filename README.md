@@ -15,6 +15,10 @@ python3 main.py examples/sqrt2.json \
 
 演示中的第一版推导只证明分子为偶数就宣称矛盾。审查者指出漏洞，作者补证分母也为偶数。新审查会话只收到**原题和修订后的证明**。可以在 `runs/demo/steps/` 对照 `author-01`、`critic-01`、`author-02` 和 `audit-02`；最终结果在 `runs/demo/result.json`。原题是 ProofCouncil 的公开演示题，脚本回复由本仓库编写。
 
+## 论文案例
+
+[AI 质量付款的证明案例](examples/quality-payment/)研究平台最优报价何时让网站增产却少赚。案例提供可运行的题面、完整证明、Lean 和 SymPy 核验，以及 App 蜂群与公开脚本的实测记录。
+
 ## 换成自己的题
 
 在本机设置 `MATH_PROOF_API_KEY`。如使用兼容服务，设置 `MATH_PROOF_BASE_URL` 为它的 HTTPS `/v1` 地址。复制 `examples/sqrt2.json`，更换其中的题目，可选地列出几条希望独立尝试的数学路线。
