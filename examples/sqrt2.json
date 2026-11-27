@@ -1,0 +1,4 @@
+{
+  "statement": "Prove that the positive real square root of 2 is irrational. You may use elementary facts about parity and reduced fractions.",
+  "routes": ["lowest-terms fraction and parity", "prime factorization and exponent parity", "look for mistakes or counterexamples in elementary approaches"]
+}

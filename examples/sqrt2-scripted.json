@@ -1,0 +1,10 @@
+{
+  "explore-01": {"status": "promising", "note": "Write sqrt(2)=a/b in lowest terms. Use a²=2b² to show each of a,b is even."},
+  "explore-02": {"status": "promising", "note": "The exponent of 2 in a nonzero integer square is even. The equation a²=2b² would force one even exponent and one odd exponent."},
+  "explore-03": {"status": "dead_end", "note": "Bounding sqrt(2) strictly between consecutive integers only excludes integers. For example 3/2 is in the same interval and is rational."},
+  "author-01": {"kind": "proof", "argument": "Assume sqrt(2)=a/b for positive coprime integers. Then a²=2b², so a is even. This contradicts a and b being coprime, proving irrationality."},
+  "critic-01": {"verdict": "revise", "feedback": "One even integer can be coprime to an odd integer. Put a=2k in a²=2b² and infer b²=2k², so b is also even."},
+  "author-02": {"kind": "proof", "argument": "Assume sqrt(2)=a/b for positive coprime integers a and b. Squaring gives a²=2b². An odd integer has odd square, so a is even. Set a=2k. Substitution gives b²=2k², so b is even by the same parity argument. Thus 2 divides both a and b, a contradiction."},
+  "critic-02": {"verdict": "accept", "feedback": "The reduced fraction exists if sqrt(2) is rational and positive. Both evenness deductions are valid and contradict coprimality."},
+  "audit-02": {"verdict": "accept", "feedback": "The argument proves irrationality of the requested real square root with no extra hypotheses."}
+}
